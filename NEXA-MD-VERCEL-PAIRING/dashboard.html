@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#02040a">
+<meta name="description" content="Manage your Nexa MD session.">
+<title>My dashboard - Nexa MD</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<main id="main"><div class="wrap">
+  <section class="hero u-padding-40px-0-16px"><h1>My <span class="glow">dashboard</span></h1></section>
+  <div id="login" class="card hidden u-max-width-520px-margin-0-auto">
+    <h2>Open your dashboard</h2><p class="muted">Paste the access key you received when you linked your number.</p>
+    <form id="loginForm" novalidate><div class="field"><label for="tok">Access key</label><input id="tok" class="mono" autocomplete="off" spellcheck="false" placeholder="nxs_…"><p class="error" id="lerr" role="alert"></p></div>
+      <button class="btn primary" type="submit">Open dashboard</button> <a class="btn" href="/pair.html">Link a number</a></form>
+  </div>
+  <div id="app" class="stack hidden">
+    <div class="card"><div class="u-display-flex-justify-content-space-between-gap-12px-flex-wrap-wrap-align-items-center"><h2 id="num" class="u-margin-0"></h2><div class="u-display-flex-gap-12px-align-items-center"><span id="badge-slot"></span><span class="live" id="live"><span class="dot"></span><span>Live</span></span></div></div>
+      <p class="error" id="lasterr"></p>
+      <dl class="kv u-margin-top-14px"><dt>Session ID</dt><dd class="mono" id="sid"></dd><dt>Bot version</dt><dd id="ver"></dd><dt>Online for</dt><dd id="up"></dd><dt>Linked on</dt><dd id="since"></dd><dt>Active commands</dt><dd id="cmds"></dd></dl>
+      <div class="btn-row u-margin-top-18px"><button class="btn" id="reconnect" type="button">Reconnect</button><button class="btn" id="disconnect" type="button">Disconnect</button><button class="btn danger" id="delete" type="button">Delete session</button><button class="btn" id="signout" type="button">Sign out of this device</button></div></div>
+    <form class="card" id="settingsForm"><h2>Bot settings</h2><p class="muted small">Only affects your own number.</p><div id="fields"></div><button class="btn primary" type="submit">Save settings</button></form>
+  </div>
+  <div id="gone" class="card empty hidden u-max-width-520px-margin-0-auto"><div class="big">🌌</div><h2>This session no longer exists</h2><p class="muted">It was deleted or logged out. Link your number again to get a new one.</p><a class="btn primary" href="/pair.html">Link my WhatsApp</a></div>
+</div></main>
+<noscript><p class="banner warn">Nexa MD needs JavaScript enabled to pair your account.</p></noscript>
+<script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>

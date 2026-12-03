@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#02040a">
+<meta name="description" content="Your WhatsApp is linked to Nexa MD.">
+<title>Connected - Nexa MD</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<main id="main"><div class="wrap u-max-width-640px">
+  <section class="hero u-padding-bottom-16px"><div class="big u-font-size-3rem">✅</div><span class="eyebrow">Step 2 of 2</span><h1 id="title">Checking your link…</h1><p class="lead" id="lead"></p></section>
+  <div class="card stack" id="card">
+    <div class="spinner" id="spin"></div>
+    <div id="done" class="hidden stack">
+      <p>Open any WhatsApp chat and send <code id="menuCmd">.menu</code> to see everything Nexa MD can do.</p>
+      <div><label for="key">Your personal access key</label><input id="key" readonly class="mono"><div class="help">This is your login to the dashboard. <b>Save it now</b>: it is stored only on this device and cannot be shown again.</div></div>
+      <div class="btn-row"><button class="btn" id="copyKey" type="button">Copy access key</button><a class="btn primary" href="/dashboard.html">Open my dashboard</a></div>
+    </div>
+    <div id="none" class="hidden empty"><div class="big">🔗</div><p>No pairing in progress on this device.</p><a class="btn primary" href="/pair.html">Link my WhatsApp</a></div>
+  </div>
+</div></main>
+<noscript><p class="banner warn">Nexa MD needs JavaScript enabled to pair your account.</p></noscript>
+<script type="module" src="/js/success.js"></script>
+</body>
+</html>
